@@ -1,0 +1,13 @@
+# 编译产物
+build/
+*.bin
+*.elf
+
+# 备份与临时文件
+*.bak
+*.tmp
+.tmp/
+
+# 系统垃圾
+.DS_Store
+Thumbs.db
